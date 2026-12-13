@@ -1,6 +1,14 @@
 const CACHE_NAME = 'pivdenne-komfort-v4';
 const APP_ROOT = new URL('./', self.registration.scope);
-const SHELL_URLS = ['', 'index.html', 'manifest.json', 'app-icon.svg'].map(
+const SHELL_URLS = [
+  '',
+  'index.html',
+  'manifest.json',
+  'app-icon.svg',
+  'app-icon-180.png',
+  'app-icon-192.png',
+  'app-icon-512.png',
+].map(
   (path) => new URL(path, APP_ROOT).href
 );
 
